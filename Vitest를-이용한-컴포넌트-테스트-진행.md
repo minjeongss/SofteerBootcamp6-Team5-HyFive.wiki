@@ -1,5 +1,5 @@
 ## **0. 테스트 결과 화면 미리보기**
-<img width="568" height="483" alt="스크린샷 2025-08-27 오전 1 25 44" src="https://github.com/user-attachments/assets/8e827401-127f-4b00-9782-ed40f0ecfcfb" />
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-vitest.png" /> 
 
 ## **1. 테스트를 도입하게 된 계기**
 
