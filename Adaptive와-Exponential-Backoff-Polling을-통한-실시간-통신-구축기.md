@@ -83,7 +83,8 @@ Polling은 일정 주기마다 fetch를 진행하는 간단한 방법이나, 서
 
 ### 실시간 예약 현황 페이지
 
-<img alt="polling-실시간예약현황" src="https://github.com/user-attachments/assets/f4a07c96-22c4-42c0-aa4e-c0d114800cab" />
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-polling1.png" />
+
 
 - **기능**
     - Polling으로 새로운 데이터 수신 알림
@@ -143,7 +144,7 @@ const mergePendingToVisible = () => {
 
 ### 실시간 운행 현황 페이지
 
-<img alt="polling-실시간운행현황" src="https://github.com/user-attachments/assets/662371a7-9d8d-4ad0-bafa-f89c7b9736c9" />
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-polling2.png" />
 
 - **데이터 관리 방법**
 
