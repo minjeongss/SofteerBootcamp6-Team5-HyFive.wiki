@@ -124,7 +124,7 @@ it("오늘 날짜는 다른 색상이 적용된다.", () => {
 
 ### 테스트 진행 결과
 
-<img width="778" height="243" alt="스크린샷 2025-08-27 오전 1 27 04" src="https://github.com/user-attachments/assets/cf6322cc-2f1d-46c7-a46a-3485acb6df1b" />
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-vitest2.png" /> 
 
 
 
