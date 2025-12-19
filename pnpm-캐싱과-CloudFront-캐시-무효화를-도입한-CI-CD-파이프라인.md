@@ -1,4 +1,4 @@
-<img alt="Image" src="https://github.com/user-attachments/assets/2cc6b76e-bcac-49e9-9243-cf0f1e696522" />
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/architech-cicd.png" />
 
 <h2>👀 도입 배경</h2>
 <p>가치타 서비스를 데모데이에 제공하기 위해선 빌드 및 배포는 필수적이었습니다. 매번 필요한 순간에 검사를 빌드를 하고, 배포를 하는 과정이 비효율적이라고 생각해 자동화 파이프라인 도입을 고민하게 되었습니다.</p>
@@ -148,7 +148,7 @@ CI 캐시 최적화 | .pnpm-store만 저장하면 됨 | .yarn/cache zip 저장 |
 
 변경 전 | 변경 후
 -- | --
-<img width="444" height="238" alt="Image" src="https://github.com/user-attachments/assets/bdec79f1-1677-4f30-9a25-8a798c41f0de" />  |  <img width="439" height="233" alt="Image" src="https://github.com/user-attachments/assets/401a2f24-c2ce-419d-ae76-dc154a5eeff5" />
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd1.png" />  |  <img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd2.png" /> 
 
 
 - **도입 효과**
@@ -277,7 +277,7 @@ images/ | ✅ 가능 | Presigned URL로만 조회
     - 저장시에 암호화를 진행하여 파일 자체에 암호화를 거는 것이기에 민감 데이터가 아닌 이상 기본 설정을 사용하는 것이 오버엔지니어링을 하지 않는 방법입니다.
     - 만약 사용자가 이미지를 조회하는 경우에 보안을 강화하고 싶다면, IAM-S3 버킷 정책으로 열람자를 제한하고 사용자별로 Pre-signed URL을 발급하여 제어할 수 있습니다.
 
-<img alt="image" src="https://github.com/user-attachments/assets/32b05d1b-2d1e-46de-9e8f-c7d6236e1f47" />
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd3.png" /> 
 
 ### folder 구조
 
@@ -285,8 +285,7 @@ images/ | ✅ 가능 | Presigned URL로만 조회
 - backend: 백엔드의 프로덕션 빌드
 - images: 사용자가 업로드하는 차량의 정적 이미지 아카이빙
 
-<img alt="image" src="https://github.com/user-attachments/assets/3352b6f3-aa5a-4215-affb-f5885618baff" />
-
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd4.png" /> 
 ## 🌐 AWS Cloudfront: 배포의 시작점
 
 ### default origin 설정: SPA 초기진입 대응
@@ -294,16 +293,14 @@ images/ | ✅ 가능 | Presigned URL로만 조회
 - default root object: index.html 설정
 
 Cloudfront는 / 요청을 받으면 루트 경로의 index.html을 찾지 못하는 경우 403을 리턴하게 됩니다. 현재 배포하고자 하는 프로젝트가 SPA이기에, 초기 진입점을 index.html로 명시해야 합니다.
-<img alt="image" src="https://github.com/user-attachments/assets/7893cb05-5fa5-4054-831e-72df6281ebe7" />
-
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd5.png" /> 
 ### error page 설정: SPA 라우터 이동 대응
 
 - Error pages의 403 에러: index.html 응답 및 HTTP response code 200 처리
 - Error pages의 404 에러: index.html 응답 및 HTTP response code 200 처리
 
 SPA의 경우, 서버 라우팅이 아닌 클라이언트 라우팅이기에 /book이라는 파일을 찾다가 404를 리턴하게 됩니다. Cloudfront에서 403, 404를 받아도 index.html 및 200을 리턴해주어야, SPA가 해당 url(/book)을 처리하고 정상 페이지를 렌더링할 수 있습니다.
-<img alt="image" src="https://github.com/user-attachments/assets/32eca1fd-9004-480e-afbd-07db73dab0da" />
-
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd6.png" /> 
 ## 트러블슈팅
 
 ### CI 워크플로우에서 사전 빌드 아티팩트를 CD 워크플로우에서 활용 불가능
@@ -315,8 +312,7 @@ CI 워크플로우에서 사전 빌드 테스트를 한 파일을 아티팩트�
 - 문제 상황
 
 CI, CD가 동일하지 않은 다른 워크플로우에서 동작한다면 아티팩트를 찾을 수 없어 사용이 불가능함을 깨달았습니다.
-<img alt="image" src="https://github.com/user-attachments/assets/f88b7fd6-88a5-40b3-b065-d5a709e14cfa" />
-
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd7.png" /> 
 - **해결법**
 
 CI 워크플로우와 CD 워크플로우에서 모두 빌드를 진행하기로 했으며, 각 워크플로우에서의 빌드 목적에는 명확한 목적의 차이를 두었습니다.
@@ -324,7 +320,6 @@ CI 워크플로우와 CD 워크플로우에서 모두 빌드를 진행하기로 
 - CI 워크플로우: 사전에 프로덕션 빌드를 테스트한다.
 - CD 워크플로우: 검증된 파일을 프로덕션 빌드하여 배포에 활용한다.
 
-<img alt="image" src="https://github.com/user-attachments/assets/05ca6f60-ebd8-4f61-b15a-3a4e481c72ac" />
-
+<img alt="image" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/ex-cicd8.png" /> 
 
 <!-- notionvc: 2b9bb41d-c38d-41e7-92b3-848c372aff31 -->
