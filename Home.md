@@ -1,4 +1,4 @@
-<img alt="wiki_home" src="https://github.com/user-attachments/assets/0add6516-1f10-4a2e-9df2-a8b0643c4b0f" />
+<img alt="wiki_home" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/main.png" />
 <br/>
 <br/>
 
@@ -10,11 +10,9 @@
 ## 🧑‍💻 팀원 소개
 
 | [김민정](https://github.com/minjeongss) | [유재민](https://github.com/jjamming) | [신지수](https://github.com/didyou88) | [성유진](https://github.com/jin20fd) |
-| :--: | :--: | :--: | :--: |
-| <img alt="🐿️ 얼룩다람쥐" src="https://github.com/user-attachments/assets/a75e68d9-5d0b-4f02-8e4a-0017ff582ef1" width="120"/> | <img alt="🐤 병아리" src="https://github.com/user-attachments/assets/56d466bb-b998-4c84-936f-25260ad2130b" width="120"/> | <img alt="🐙 문어" src="https://github.com/user-attachments/assets/3a020da6-03fa-4d07-a764-1386dffd464e" width="120"/> | <img alt="🦦 수달" src="https://github.com/user-attachments/assets/f42bd4aa-6485-4487-a9c9-e9ef25c3040f" width="120"/> |
-| `Frontend` | `Frontend` | `Backend` | `Backend` |
-
-
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|                                <img alt="🐿️ 김민정" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/team-kim.png"/>                                 |                                 <img alt="🐤 유재민" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/team-yu.png" />                                 | <img alt="🐙 신지수" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/team-shin.png" /> |                                 <img alt="🦦 성유진" src="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/blob/dev/docs/team-sung.png" />                                  |
+|                                                                                      `Frontend`                                                                                       |                                                                                      `Frontend`                                                                                       |                                                       `Backend`                                                       |                                                                                       `Backend`                                                                                        |
 ## 🚏 문서 한눈에 보기
 | 섹션 | 설명 |
 |------|------|
