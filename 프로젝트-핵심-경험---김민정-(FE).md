@@ -17,7 +17,7 @@
 
 <ul>
   <li>
-    <a href="https://github.com/softeerbootcamp-6th/Team5-HyFive/wiki/%EC%A7%80%EB%8F%84-%EB%A0%8C%EB%8D%94%EB%A7%81%EC%9D%84-%ED%98%84%EB%AA%85%ED%95%98%EA%B2%8C-%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95">
+    <a href="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/wiki/%EC%A7%80%EB%8F%84-%EB%A0%8C%EB%8D%94%EB%A7%81%EC%9D%84-%ED%98%84%EB%AA%85%ED%95%98%EA%B2%8C-%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95">
       지도 렌더링을 현명하게 하는 방법
     </a>
     <ul>
@@ -27,8 +27,8 @@
     </ul>
   </li>
 
-<li><a href="https://github.com/softeerbootcamp-6th/Team5-HyFive/wiki/Adaptive%EC%99%80-Exponential-Backoff-Polling%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%86%B5%EC%8B%A0-%EA%B5%AC%EC%B6%95%EA%B8%B0">실시간 데이터 정보: Polling으로 refresh!</a></li>
-<li><a href="https://github.com/softeerbootcamp-6th/Team5-HyFive/wiki/pnpm-%EC%BA%90%EC%8B%B1%EA%B3%BC-CloudFront-%EC%BA%90%EC%8B%9C-%EB%AC%B4%ED%9A%A8%ED%99%94%EB%A5%BC-%EB%8F%84%EC%9E%85%ED%95%9C-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">pnpm 캐싱과 CloudFront 캐시 무효화를 도입한 CI CD 파이프라인
+<li><a href="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/wiki/Adaptive%EC%99%80-Exponential-Backoff-Polling%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%86%B5%EC%8B%A0-%EA%B5%AC%EC%B6%95%EA%B8%B0">실시간 데이터 정보: Polling으로 refresh!</a></li>
+<li><a href="https://github.com/minjeongss/SofteerBootcamp6-Team5-HyFive/wiki/pnpm-%EC%BA%90%EC%8B%B1%EA%B3%BC-CloudFront-%EC%BA%90%EC%8B%9C-%EB%AC%B4%ED%9A%A8%ED%99%94%EB%A5%BC-%EB%8F%84%EC%9E%85%ED%95%9C-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">pnpm 캐싱과 CloudFront 캐시 무효화를 도입한 CI CD 파이프라인
 </a></li>
 <li><a href="https://spiffy-centipede-875.notion.site/react-hook-form-zod-24d62570e7c480e8956ae78b0a5dad1d">차량 등록: react-hoo-form-zod로 클린하게 관리하기</a></li>
 <li><a href="https://spiffy-centipede-875.notion.site/24e62570e7c480809f91c8d0d3958042">드래그 앤 드롭 파일 업로더 구현</a></li>
